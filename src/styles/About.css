@@ -1,0 +1,215 @@
+/* ============================================
+   About.css
+   ============================================ */
+
+.about {
+  padding: var(--section-padding);
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.about-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.about-header {
+  margin-bottom: 64px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* ── Summary Card ────────────────────────── */
+.about-summary-card {
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-summary-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cyan), var(--blue-accent), transparent);
+}
+
+.about-quote {
+  font-family: var(--font-mono);
+  font-size: 2.5rem;
+  color: var(--cyan-glow);
+  line-height: 1;
+  margin-bottom: -8px;
+}
+
+.about-summary-text {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.85;
+  margin-bottom: 28px;
+}
+
+.about-summary-text strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about-highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.about-highlight-icon {
+  width: 32px;
+  height: 32px;
+  background: var(--cyan-dim);
+  border: 1px solid var(--border-glass);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* ── Right Column ────────────────────────── */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Education Card */
+.about-edu-card {
+  padding: 32px;
+  position: relative;
+}
+
+.about-edu-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16px;
+  bottom: 16px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--cyan), transparent);
+  border-radius: 2px;
+}
+
+.about-card-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-card-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border-subtle);
+}
+
+.about-edu-degree {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.about-edu-college {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.about-edu-period {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--cyan);
+  background: var(--cyan-dim);
+  padding: 3px 10px;
+  border-radius: 100px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* Internship Card */
+.about-intern-card {
+  padding: 32px;
+}
+
+.about-intern-role {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 4px;
+}
+
+.about-intern-company {
+  font-size: 0.9rem;
+  color: var(--cyan);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.about-intern-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-intern-points li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.6;
+}
+
+.about-intern-points li::before {
+  content: '▹';
+  color: var(--cyan);
+  font-size: 0.8rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-summary-card { padding: 28px; }
+  .about-edu-card,
+  .about-intern-card { padding: 24px; }
+}
